@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Bill Calculator</title>
+    <link rel="stylesheet" type="text/css" href="./task.css">
+</head>
+<body>
+    <div class = "content">
+    <h1>Electricity Bill Calculator</h1>
+    <p><h2>Current Tariff Slabs</h2></p>
+    <table align="center" cellspacing ="1" border="2"  cellpadding = "3">
+        <th>Units</th>
+        <th>Rate Per Unit(Rupees)</th>
+        <tr>
+            <td>0-100</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td>101-200</td>
+            <td>7</td>
+        </tr>
+        <tr>
+            <td>201 and above</td>
+            <td>10</td>
+        </tr>
+    </table>
+     <p><h2>Enter Units Consumed</h2></p>
+     <input id="units" type="number" placeholder="Enter units consumed">
+     <br><br>
+     <button onclick="calculate()">CALCULATE</button>
+     <h3 id="total"></h3>
+     <br>
+     <p><h3 class="name">Electricity Bill Calculator By 2500030078-Meghana Naidu</h3></p>
+</div>
+    <script src="./task.js"></script>
+</body>
+</html>
